@@ -1,1 +1,192 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8f7;
+  color: #193b36;
+  min-height: 100vh;
+}
+
+.topbar {
+  background: #ffffff;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.topbar h1 {
+  font-size: 30px;
+}
+
+.topbar p {
+  margin-top: 5px;
+  color: #657773;
+}
+
+#language {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccd8d5;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #687b77;
+}
+
+.voice-card {
+  background: white;
+  border-radius: 22px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.mic-button {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: none;
+  font-size: 45px;
+  cursor: pointer;
+  background: #1d7165;
+  color: white;
+  transition: 0.2s;
+}
+
+.mic-button:hover {
+  transform: scale(1.05);
+}
+
+.mic-button.listening {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+#voiceStatus {
+  margin: 18px 0;
+}
+
+.speech-box {
+  background: #f1f6f5;
+  border-radius: 12px;
+  padding: 18px;
+  min-height: 60px;
+  margin: 20px 0;
+  color: #526460;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#confirmButton {
+  background: #1d7165;
+  color: white;
+}
+
+#clearButton {
+  background: #e5ecea;
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.quick-actions button {
+  border: none;
+  background: white;
+  border-radius: 15px;
+  padding: 20px 10px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  color: #193b36;
+}
+
+.quick-actions button:hover {
+  transform: translateY(-2px);
+}
+
+.quick-actions span {
+  display: block;
+  margin-top: 8px;
+}
+
+.result-card {
+  background: white;
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 15px;
+  min-height: 120px;
+}
+
+.disclaimer {
+  margin-top: 25px;
+  padding: 15px;
+  background: #fff8e6;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #675b3d;
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .quick-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .voice-card {
+    padding: 25px 15px;
+  }
+}
