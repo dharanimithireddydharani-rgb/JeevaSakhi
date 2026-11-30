@@ -1,1 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JeevaSakhi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+
+  <header class="topbar">
+    <div>
+      <h1>JeevaSakhi</h1>
+      <p>Your Voice. Your Health. Your Companion.</p>
+    </div>
+
+    <select id="language">
+      <option value="en-IN">English</option>
+      <option value="te-IN">తెలుగు</option>
+      <option value="hi-IN">हिन्दी</option>
+    </select>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h2>How can I help you today?</h2>
+      <p>Speak naturally in your preferred language.</p>
+    </section>
+
+    <section class="voice-card">
+
+      <button id="micButton" class="mic-button">
+        🎙️
+      </button>
+
+      <h3 id="voiceStatus">Tap to speak</h3>
+
+      <div class="speech-box">
+        <span id="recognizedText">
+          Your speech will appear here...
+        </span>
+      </div>
+
+      <div class="buttons">
+        <button id="confirmButton">✓ Confirm</button>
+        <button id="clearButton">Clear</button>
+      </div>
+
+    </section>
+
+    <section class="quick-actions">
+
+      <button onclick="showMedicine()">
+        💊
+        <span>Medicine</span>
+      </button>
+
+      <button onclick="showSymptoms()">
+        📝
+        <span>Health Notes</span>
+      </button>
+
+      <button onclick="showTimeline()">
+        📅
+        <span>Health Timeline</span>
+      </button>
+
+      <button onclick="showDoctorSummary()">
+        🩺
+        <span>Doctor Summary</span>
+      </button>
+
+    </section>
+
+    <section id="result" class="result-card">
+      <h2>JeevaSakhi</h2>
+      <p>Start by speaking your request.</p>
+    </section>
+
+    <section class="disclaimer">
+      <strong>Important:</strong>
+      JeevaSakhi is an information and reminder tool.
+      It does not replace professional medical advice.
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
